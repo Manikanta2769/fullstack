@@ -1,0 +1,39 @@
+p{
+    color:blue;
+}
+#main-container{
+    padding:20px;
+    background-color: blanchedalmond;
+}
+ul,ol{
+    color:red;
+    border-left:1px solid;
+    padding:2px
+}
+a[href*="http"]{
+    color:red;
+    text-decoration:underline;
+}
+button:hover{
+    background-color: green;
+    color:white;
+    cursor:pointer;
+}
+p::first-letter{
+    font-size:2em;
+    font-weight:bold;
+    color:red;
+}
+li:nth-child(even){
+    background-color:aqua;
+}
+h2::before{
+    content: "";
+    display: inline-block;
+    width: 20px;
+    height: 20px;
+    background-image: url("Screenshot 2026-12-16 101323.png");
+    background-size: contain;
+    background-repeat: no-repeat;
+    margin-right: 0.5em;
+}
