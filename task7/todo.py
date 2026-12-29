@@ -5,3 +5,7 @@ def show_menu():
 
 if __name__ == "__main__":
     show_menu()
+
+def add_task(task):
+    tasks.append(task)
+    print(f"Added: {task}")
