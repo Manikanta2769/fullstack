@@ -1,1 +1,2 @@
 Line 1: Changed by User 1 on branch-X
+Line 1: Changed by User 2 on branch-Y
