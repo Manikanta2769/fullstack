@@ -1,1 +1,1 @@
-Line 1: Initial shared text
+Line 1: Changed by User 2 on branch-Y
